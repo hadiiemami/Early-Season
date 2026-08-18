@@ -1,0 +1,482 @@
+(venv Early-Season) $ python3 root.py 
+Early-Season
+├── .RData
+├── .Rhistory
+├── .gitignore
+├── Crop.zip
+├── Dataset
+│   ├── 2020.csv
+│   ├── 2021.csv
+│   ├── 2022.csv
+│   ├── 2023.csv
+│   ├── 2024.csv
+│   ├── Topic.docx
+│   └── dataset_analysis.txt
+├── Early-Season.zip
+├── Ex.zip
+├── README.md
+├── Work.zip
+├── __pycache__
+│   └── shap.cpython-313.pyc
+├── audit_plots_vs_csv.py
+├── config
+│   ├── __init__.py
+│   ├── __pycache__
+│   │   ├── __init__.cpython-312.pyc
+│   │   ├── __init__.cpython-313.pyc
+│   │   ├── model_config.cpython-312.pyc
+│   │   ├── model_config.cpython-313.pyc
+│   │   ├── paths.cpython-312.pyc
+│   │   ├── paths.cpython-313.pyc
+│   │   └── visualization_config.cpython-313.pyc
+│   ├── model_config.py
+│   ├── paths.py
+│   └── visualization_config.py
+├── configs
+│   ├── data_config.yaml
+│   ├── model_config.yaml
+│   └── training_config.yaml
+├── data
+│   ├── __init__.py
+│   ├── __pycache__
+│   │   ├── __init__.cpython-312.pyc
+│   │   ├── __init__.cpython-313.pyc
+│   │   ├── exporter.cpython-312.pyc
+│   │   ├── exporter.cpython-313.pyc
+│   │   ├── loader.cpython-312.pyc
+│   │   ├── loader.cpython-313.pyc
+│   │   ├── preprocessor.cpython-312.pyc
+│   │   ├── preprocessor.cpython-313.pyc
+│   │   ├── splitter.cpython-312.pyc
+│   │   └── splitter.cpython-313.pyc
+│   ├── exporter.py
+│   ├── loader.py
+│   ├── preprocessor.py
+│   └── splitter.py
+├── environment.yml
+├── evaluation
+│   ├── __init__.py
+│   ├── __pycache__
+│   │   ├── __init__.cpython-312.pyc
+│   │   ├── __init__.cpython-313.pyc
+│   │   ├── confusion_matrix.cpython-312.pyc
+│   │   ├── confusion_matrix.cpython-313.pyc
+│   │   ├── evaluator.cpython-312.pyc
+│   │   ├── evaluator.cpython-313.pyc
+│   │   ├── metrics_calculator.cpython-312.pyc
+│   │   ├── metrics_calculator.cpython-313.pyc
+│   │   ├── per_class_analyzer.cpython-312.pyc
+│   │   ├── per_class_analyzer.cpython-313.pyc
+│   │   ├── uncertainty_quantifier.cpython-312.pyc
+│   │   └── uncertainty_quantifier.cpython-313.pyc
+│   ├── confusion_matrix.py
+│   ├── evaluator.py
+│   ├── metrics_calculator.py
+│   ├── per_class_analyzer.py
+│   └── uncertainty_quantifier.py
+├── experiments
+│   ├── Early_Season_Crop_Comprehensive.ipynb
+│   └── original_notebook.ipynb
+├── explainability
+│   ├── __init__.py
+│   ├── __pycache__
+│   │   ├── __init__.cpython-313.pyc
+│   │   ├── attention_analyzer.cpython-313.pyc
+│   │   ├── integrated_gradients.cpython-313.pyc
+│   │   ├── permutation_importance.cpython-313.pyc
+│   │   ├── shap_analyzer.cpython-313.pyc
+│   │   └── temporal_analyzer.cpython-313.pyc
+│   ├── attention_analyzer.py
+│   ├── integrated_gradients.py
+│   ├── permutation_importance.py
+│   ├── shap_analyzer.py
+│   └── temporal_analyzer.py
+├── exports
+│   ├── CSV_COLUMNS_REFERENCE.txt
+│   ├── data
+│   │   ├── .RData
+│   │   ├── .Rhistory
+│   │   ├── ALL_CSV_DATA_CONSOLIDATED.txt
+│   │   ├── Crop.R
+│   │   ├── Dust.R
+│   │   ├── Exports
+│   │   │   └── exploration
+│   │   │       ├── class_distribution.png
+│   │   │       └── class_distribution.svg
+│   │   ├── evaluation
+│   │   │   ├── calibration_analysis.csv
+│   │   │   ├── calibration_analysis.png
+│   │   │   ├── calibration_analysis.svg
+│   │   │   ├── confidence_distribution.csv
+│   │   │   ├── confidence_intervals.csv
+│   │   │   ├── confused_pairs.csv
+│   │   │   ├── confusion_comparison.csv
+│   │   │   ├── confusion_matrices.csv
+│   │   │   ├── confusion_matrices.png
+│   │   │   ├── confusion_matrices.svg
+│   │   │   ├── confusion_matrices_long.csv
+│   │   │   ├── diagonal_strength.csv
+│   │   │   ├── error_analysis_per_class.csv
+│   │   │   ├── evaluation_results_complete.pkl
+│   │   │   ├── evaluation_summary.csv
+│   │   │   ├── overall_metrics.csv
+│   │   │   ├── overall_metrics.png
+│   │   │   ├── overall_metrics.svg
+│   │   │   ├── per_class_detailed_metrics.csv
+│   │   │   ├── per_class_metrics.csv
+│   │   │   ├── per_class_metrics.png
+│   │   │   ├── per_class_metrics.svg
+│   │   │   ├── per_class_progression.csv
+│   │   │   ├── per_class_rankings.csv
+│   │   │   ├── per_class_uncertainty.csv
+│   │   │   └── uncertainty_sample_level.csv
+│   │   ├── explainability
+│   │   │   ├── attention_aggregated_by_crop.csv
+│   │   │   ├── attention_aggregated_by_crop.png
+│   │   │   ├── attention_aggregated_by_crop.svg
+│   │   │   ├── attention_entropy.csv
+│   │   │   ├── attention_scenario_comparison.csv
+│   │   │   ├── attention_temporal_samples.csv
+│   │   │   ├── ig_feature_importance.csv
+│   │   │   ├── ig_per_crop_attribution.csv
+│   │   │   ├── ig_sample_attributions.csv
+│   │   │   ├── ig_statistics.csv
+│   │   │   ├── ig_temporal_feature_heatmap.csv
+│   │   │   ├── ig_temporal_feature_heatmap.png
+│   │   │   ├── ig_temporal_feature_heatmap.svg
+│   │   │   ├── permutation_feature_importance.csv
+│   │   │   ├── permutation_scenario_comparison.csv
+│   │   │   ├── permutation_stable_features.csv
+│   │   │   ├── permutation_stable_features.png
+│   │   │   ├── permutation_stable_features.svg
+│   │   │   ├── permutation_temporal_importance.csv
+│   │   │   ├── shap_feature_importance.csv
+│   │   │   ├── shap_feature_importance.png
+│   │   │   ├── shap_feature_importance.svg
+│   │   │   ├── shap_sample_values.csv
+│   │   │   ├── shap_statistics.csv
+│   │   │   ├── shap_temporal_feature_heatmap.csv
+│   │   │   ├── shap_temporal_feature_heatmap.png
+│   │   │   ├── shap_temporal_feature_heatmap.svg
+│   │   │   ├── temporal_ablation_importance.csv
+│   │   │   ├── temporal_consistency.csv
+│   │   │   ├── temporal_critical_windows.csv
+│   │   │   ├── temporal_critical_windows.png
+│   │   │   ├── temporal_critical_windows.svg
+│   │   │   ├── temporal_per_crop_patterns.csv
+│   │   │   ├── temporal_permutation_importance.csv
+│   │   │   ├── temporal_progressive_accuracy.csv
+│   │   │   ├── temporal_scenario_comparison.csv
+│   │   │   ├── xai_complete_results.pkl
+│   │   │   ├── xai_feature_importance_comparison.png
+│   │   │   ├── xai_feature_importance_comparison.svg
+│   │   │   ├── xai_statistics_comparison.png
+│   │   │   └── xai_statistics_comparison.svg
+│   │   ├── exploration
+│   │   │   ├── class_distribution.csv
+│   │   │   ├── class_distribution.png
+│   │   │   ├── class_distribution.svg
+│   │   │   ├── correlation_matrix_W1.csv
+│   │   │   ├── correlation_matrix_W1.png
+│   │   │   ├── correlation_matrix_W1.svg
+│   │   │   ├── ndvi_temporal.csv
+│   │   │   ├── ndvi_temporal.png
+│   │   │   ├── ndvi_temporal.svg
+│   │   │   ├── spectral_signatures.csv
+│   │   │   ├── spectral_signatures.png
+│   │   │   ├── spectral_signatures.svg
+│   │   │   ├── split_distribution.csv
+│   │   │   ├── split_distribution.png
+│   │   │   ├── split_distribution.svg
+│   │   │   ├── vegetation_indices_w4.csv
+│   │   │   ├── vegetation_indices_w4.png
+│   │   │   └── vegetation_indices_w4.svg
+│   │   └── training
+│   │       ├── best_models.csv
+│   │       ├── model_comparison.csv
+│   │       ├── model_comparison.png
+│   │       ├── model_comparison.svg
+│   │       ├── training_history.csv
+│   │       ├── training_history.png
+│   │       └── training_history.svg
+│   └── metadata
+│       ├── export_manifest.json
+│       └── training_export_manifest.json
+├── exports.zip
+├── models
+│   ├── __init__.py
+│   ├── __pycache__
+│   │   ├── __init__.cpython-312.pyc
+│   │   ├── __init__.cpython-313.pyc
+│   │   ├── base.cpython-313.pyc
+│   │   ├── tft.cpython-312.pyc
+│   │   ├── tft.cpython-313.pyc
+│   │   ├── vit.cpython-312.pyc
+│   │   └── vit.cpython-313.pyc
+│   ├── base.py
+│   ├── layers
+│   │   ├── __init__.py
+│   │   ├── __pycache__
+│   │   │   ├── __init__.cpython-312.pyc
+│   │   │   ├── __init__.cpython-313.pyc
+│   │   │   ├── attention.cpython-312.pyc
+│   │   │   ├── attention.cpython-313.pyc
+│   │   │   ├── embedding.cpython-312.pyc
+│   │   │   ├── embedding.cpython-313.pyc
+│   │   │   ├── positional.cpython-312.pyc
+│   │   │   └── positional.cpython-313.pyc
+│   │   ├── attention.py
+│   │   ├── embedding.py
+│   │   └── positional.py
+│   ├── tft.py
+│   └── vit.py
+├── notebooks
+│   ├── 01_data_exploration.ipynb
+│   ├── 02_model_training.ipynb
+│   └── 03_results_analysis.ipynb
+├── outputs
+│   ├── figures
+│   │   ├── 01_class_distribution.png
+│   │   ├── Figure1_ClassDistribution_Combined.pdf
+│   │   ├── Figure1_ClassDistribution_Combined.png
+│   │   ├── Figure1_ClassDistribution_Combined.tiff
+│   │   ├── evaluation
+│   │   ├── exploration
+│   │   └── training
+│   ├── logs
+│   │   ├── TFT
+│   │   │   ├── S1
+│   │   │   │   ├── 20251226_200345
+│   │   │   │   │   ├── train
+│   │   │   │   │   │   └── events.out.tfevents.1766766825.DESKTOP-2UG3B10.9492.0.v2
+│   │   │   │   │   └── validation
+│   │   │   │   │       └── events.out.tfevents.1766766853.DESKTOP-2UG3B10.9492.1.v2
+│   │   │   │   └── 20251228_183811
+│   │   │   │       ├── train
+│   │   │   │       │   └── events.out.tfevents.1766934491.DESKTOP-2UG3B10.6152.0.v2
+│   │   │   │       └── validation
+│   │   │   │           └── events.out.tfevents.1766934518.DESKTOP-2UG3B10.6152.1.v2
+│   │   │   ├── S2
+│   │   │   │   ├── 20251226_201119
+│   │   │   │   │   ├── train
+│   │   │   │   │   │   └── events.out.tfevents.1766767279.DESKTOP-2UG3B10.9492.2.v2
+│   │   │   │   │   └── validation
+│   │   │   │   │       └── events.out.tfevents.1766767325.DESKTOP-2UG3B10.9492.3.v2
+│   │   │   │   └── 20251228_185440
+│   │   │   │       ├── train
+│   │   │   │       │   └── events.out.tfevents.1766935480.DESKTOP-2UG3B10.6152.2.v2
+│   │   │   │       └── validation
+│   │   │   │           └── events.out.tfevents.1766935504.DESKTOP-2UG3B10.6152.3.v2
+│   │   │   ├── S3
+│   │   │   │   ├── 20251226_202505
+│   │   │   │   │   ├── train
+│   │   │   │   │   │   └── events.out.tfevents.1766768105.DESKTOP-2UG3B10.9492.4.v2
+│   │   │   │   │   └── validation
+│   │   │   │   │       └── events.out.tfevents.1766768132.DESKTOP-2UG3B10.9492.5.v2
+│   │   │   │   └── 20251228_191221
+│   │   │   │       ├── train
+│   │   │   │       │   └── events.out.tfevents.1766936541.DESKTOP-2UG3B10.6152.4.v2
+│   │   │   │       └── validation
+│   │   │   │           └── events.out.tfevents.1766936566.DESKTOP-2UG3B10.6152.5.v2
+│   │   │   └── S4
+│   │   │       ├── 20251226_203944
+│   │   │       │   ├── train
+│   │   │       │   │   └── events.out.tfevents.1766768984.DESKTOP-2UG3B10.9492.6.v2
+│   │   │       │   └── validation
+│   │   │       │       └── events.out.tfevents.1766769013.DESKTOP-2UG3B10.9492.7.v2
+│   │   │       └── 20251228_192533
+│   │   │           ├── train
+│   │   │           │   └── events.out.tfevents.1766937334.DESKTOP-2UG3B10.6152.6.v2
+│   │   │           └── validation
+│   │   │               └── events.out.tfevents.1766937360.DESKTOP-2UG3B10.6152.7.v2
+│   │   └── ViT
+│   │       ├── S1
+│   │       │   ├── 20251226_205446
+│   │       │   │   ├── train
+│   │       │   │   │   └── events.out.tfevents.1766769886.DESKTOP-2UG3B10.9492.8.v2
+│   │       │   │   └── validation
+│   │       │   │       └── events.out.tfevents.1766769939.DESKTOP-2UG3B10.9492.9.v2
+│   │       │   └── 20251228_193525
+│   │       │       ├── train
+│   │       │       │   └── events.out.tfevents.1766937925.DESKTOP-2UG3B10.6152.8.v2
+│   │       │       └── validation
+│   │       │           └── events.out.tfevents.1766937972.DESKTOP-2UG3B10.6152.9.v2
+│   │       ├── S2
+│   │       │   ├── 20251226_211344
+│   │       │   │   ├── train
+│   │       │   │   │   └── events.out.tfevents.1766771025.DESKTOP-2UG3B10.9492.10.v2
+│   │       │   │   └── validation
+│   │       │   │       └── events.out.tfevents.1766771081.DESKTOP-2UG3B10.9492.11.v2
+│   │       │   └── 20251228_195828
+│   │       │       ├── train
+│   │       │       │   └── events.out.tfevents.1766939308.DESKTOP-2UG3B10.6152.10.v2
+│   │       │       └── validation
+│   │       │           └── events.out.tfevents.1766939357.DESKTOP-2UG3B10.6152.11.v2
+│   │       ├── S3
+│   │       │   ├── 20251226_215037
+│   │       │   │   ├── train
+│   │       │   │   │   └── events.out.tfevents.1766773237.DESKTOP-2UG3B10.9492.12.v2
+│   │       │   │   └── validation
+│   │       │   │       └── events.out.tfevents.1766773303.DESKTOP-2UG3B10.9492.13.v2
+│   │       │   └── 20251228_202538
+│   │       │       ├── train
+│   │       │       │   └── events.out.tfevents.1766940938.DESKTOP-2UG3B10.6152.12.v2
+│   │       │       └── validation
+│   │       │           └── events.out.tfevents.1766940989.DESKTOP-2UG3B10.6152.13.v2
+│   │       └── S4
+│   │           ├── 20251226_225809
+│   │           │   ├── train
+│   │           │   │   └── events.out.tfevents.1766777289.DESKTOP-2UG3B10.9492.14.v2
+│   │           │   └── validation
+│   │           │       └── events.out.tfevents.1766777358.DESKTOP-2UG3B10.9492.15.v2
+│   │           └── 20251228_204230
+│   │               ├── train
+│   │               │   └── events.out.tfevents.1766941950.DESKTOP-2UG3B10.6152.14.v2
+│   │               └── validation
+│   │                   └── events.out.tfevents.1766942002.DESKTOP-2UG3B10.6152.15.v2
+│   ├── models
+│   │   ├── TFT
+│   │   │   ├── S1
+│   │   │   │   ├── best_model_20251226_200345.keras
+│   │   │   │   ├── best_model_20251228_183811.keras
+│   │   │   │   ├── training_log_20251226_200345.csv
+│   │   │   │   └── training_log_20251228_183811.csv
+│   │   │   ├── S2
+│   │   │   │   ├── best_model_20251226_201119.keras
+│   │   │   │   ├── best_model_20251228_185440.keras
+│   │   │   │   ├── training_log_20251226_201119.csv
+│   │   │   │   └── training_log_20251228_185440.csv
+│   │   │   ├── S3
+│   │   │   │   ├── best_model_20251226_202505.keras
+│   │   │   │   ├── best_model_20251228_191221.keras
+│   │   │   │   ├── training_log_20251226_202505.csv
+│   │   │   │   └── training_log_20251228_191221.csv
+│   │   │   └── S4
+│   │   │       ├── best_model_20251226_203944.keras
+│   │   │       ├── best_model_20251228_192533.keras
+│   │   │       ├── training_log_20251226_203944.csv
+│   │   │       └── training_log_20251228_192533.csv
+│   │   └── ViT
+│   │       ├── S1
+│   │       │   ├── best_model_20251226_205446.keras
+│   │       │   ├── best_model_20251228_193525.keras
+│   │       │   ├── training_log_20251226_205446.csv
+│   │       │   └── training_log_20251228_193525.csv
+│   │       ├── S2
+│   │       │   ├── best_model_20251226_211344.keras
+│   │       │   ├── best_model_20251228_195828.keras
+│   │       │   ├── training_log_20251226_211344.csv
+│   │       │   └── training_log_20251228_195828.csv
+│   │       ├── S3
+│   │       │   ├── best_model_20251226_215037.keras
+│   │       │   ├── best_model_20251228_202538.keras
+│   │       │   ├── training_log_20251226_215037.csv
+│   │       │   └── training_log_20251228_202538.csv
+│   │       └── S4
+│   │           ├── best_model_20251226_225809.keras
+│   │           ├── best_model_20251228_204230.keras
+│   │           ├── training_log_20251226_225809.csv
+│   │           └── training_log_20251228_204230.csv
+│   ├── preprocessed_data.pkl
+│   └── results
+│       ├── evaluation_results.pkl
+│       └── training_results.pkl
+├── plot_csv_audit_report.json
+├── project_setup.py
+├── project_structure.py
+├── requirements.txt
+├── root.py
+├── scripts
+│   ├── export_for_visualization.py
+│   ├── generate_all_figures.R
+│   ├── run_data_preparation.py
+│   ├── run_evaluation.py
+│   ├── run_evaluation_alternative.py
+│   ├── run_full_evaluation.py
+│   ├── run_shap_only.py
+│   ├── run_training.py
+│   └── run_xai_analysis.py
+├── setup.py
+├── src
+│   ├── data
+│   │   ├── __init__.py
+│   │   ├── exploratory.py
+│   │   ├── loader.py
+│   │   ├── normalization.py
+│   │   ├── sequence_builder.py
+│   │   └── temporal_split.py
+│   ├── evaluation
+│   │   ├── __init__.py
+│   │   ├── metrics.py
+│   │   ├── uncertainty.py
+│   │   └── visualization.py
+│   ├── explainability
+│   │   ├── __init__.py
+│   │   ├── attention_maps.py
+│   │   └── shap_analysis.py
+│   ├── models
+│   │   ├── __init__.py
+│   │   ├── hybrid_model.py
+│   │   ├── layers
+│   │   │   ├── __init__.py
+│   │   │   ├── attention.py
+│   │   │   └── fusion.py
+│   │   ├── tft.py
+│   │   └── vision_transformer.py
+│   ├── training
+│   │   ├── __init__.py
+│   │   ├── callbacks.py
+│   │   ├── class_balancer.py
+│   │   ├── config.py
+│   │   ├── losses.py
+│   │   └── trainer.py
+│   └── utils
+│       ├── __init__.py
+│       ├── config.py
+│       └── helpers.py
+├── test_pipeline.py
+├── tests
+│   ├── __init__.py
+│   ├── test_data.py
+│   ├── test_data_loader.py
+│   ├── test_models.py
+│   └── test_training.py
+├── training
+│   ├── __init__.py
+│   ├── __pycache__
+│   │   ├── __init__.cpython-313.pyc
+│   │   ├── callbacks.cpython-313.pyc
+│   │   ├── losses.cpython-313.pyc
+│   │   ├── trainer.cpython-313.pyc
+│   │   └── utils.cpython-313.pyc
+│   ├── callbacks.py
+│   ├── losses.py
+│   ├── metrics.py
+│   ├── trainer.py
+│   └── utils.py
+└── visualization
+    ├── python
+    │   ├── __init__.py
+    │   └── basic_plots.py
+    └── r
+        ├── scripts
+        │   ├── 01_data_exploration.R
+        │   ├── 02_temporal_analysis.R
+        │   ├── 03_training_curves.R
+        │   ├── 04_model_comparison.R
+        │   ├── 05_confusion_matrices.R
+        │   ├── 06_feature_importance.R
+        │   ├── evaluation
+        │   │   ├── 01_confusion_matrices.R
+        │   │   ├── 02_per_class_metrics.R
+        │   │   └── 03_uncertainty_plots.R
+        │   └── explainability
+        │       ├── 01_attention_heatmaps.R
+        │       ├── 02_shap_plots.R
+        │       ├── 03_feature_importance.R
+        │       └── 04_temporal_analysis.R
+        ├── themes
+        │   └── publication_theme.R
+        └── utils
+            └── plot_helpers.R
+(venv Early-Season) $ 

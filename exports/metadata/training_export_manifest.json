@@ -1,0 +1,8 @@
+{
+  "export_timestamp": "2025-12-27T01:17:45.465667",
+  "exports": {
+    "training_history": "E:\\xAI\\Early-Season\\exports\\data\\training\\training_history.csv",
+    "model_comparison": "E:\\xAI\\Early-Season\\exports\\data\\training\\model_comparison.csv",
+    "best_models": "E:\\xAI\\Early-Season\\exports\\data\\training\\best_models.csv"
+  }
+}

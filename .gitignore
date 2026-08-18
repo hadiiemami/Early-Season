@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environments
+venv/
+.venv/
+ENV/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Machine Learning Models & Large Outputs
+outputs/models/
+*.keras
+*.h5
+*.pkl
+*.pt
+*.pth
+*.onnx
+
+# Data & R History
+.RData
+.Rhistory
+.Rproj.user
+Dataset/*.csv
+Dataset/*.zip
+
+# Logs & TensorBoard
+outputs/logs/
+*.log
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Exports (Keep CSVs if small, but ignore large dumps)
+exports/data/

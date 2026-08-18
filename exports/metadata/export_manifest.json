@@ -1,0 +1,35 @@
+{
+  "export_timestamp": "2026-01-03T23:35:37.769460",
+  "exports": {
+    "class_distribution": {
+      "path": "/media/hadi/New Volume1/xAI/Early-Season/exports/data/exploration/class_distribution.csv",
+      "description": "Yearly distribution of crop classes",
+      "timestamp": "2026-01-03T23:35:37.800329"
+    },
+    "ndvi_temporal": {
+      "path": "/media/hadi/New Volume1/xAI/Early-Season/exports/data/exploration/ndvi_temporal.csv",
+      "description": "NDVI temporal progression by crop type",
+      "timestamp": "2026-01-03T23:35:38.033047"
+    },
+    "vegetation_indices": {
+      "path": "/media/hadi/New Volume1/xAI/Early-Season/exports/data/exploration/vegetation_indices_w4.csv",
+      "description": "Vegetation indices distribution at Week 4",
+      "timestamp": "2026-01-03T23:35:38.242037"
+    },
+    "spectral_signatures": {
+      "path": "/media/hadi/New Volume1/xAI/Early-Season/exports/data/exploration/spectral_signatures.csv",
+      "description": "Mean spectral signatures by crop type and week",
+      "timestamp": "2026-01-03T23:35:38.500181"
+    },
+    "split_distribution": {
+      "path": "/media/hadi/New Volume1/xAI/Early-Season/exports/data/exploration/split_distribution.csv",
+      "description": "Class distribution across data splits",
+      "timestamp": "2026-01-03T23:35:38.506903"
+    },
+    "correlation_matrix_W1": {
+      "path": "/media/hadi/New Volume1/xAI/Early-Season/exports/data/exploration/correlation_matrix_W1.csv",
+      "description": "Feature correlation matrix for W1",
+      "timestamp": "2026-01-03T23:35:38.548207"
+    }
+  }
+}

@@ -1,0 +1,108 @@
+[
+  {
+    "plot": "%s",
+    "plot_defined_in": ".venv/lib/python3.12/site-packages/IPython/sphinxext/ipython_directive.py",
+    "csv_matches": [],
+    "has_csv": false
+  },
+  {
+    "plot": "example.png",
+    "plot_defined_in": ".venv/lib/python3.12/site-packages/matplotlib/__init__.py",
+    "csv_matches": [],
+    "has_csv": false
+  },
+  {
+    "plot": "figname.png",
+    "plot_defined_in": ".venv/lib/python3.12/site-packages/scipy/stats/_morestats.py",
+    "csv_matches": [],
+    "has_csv": false
+  },
+  {
+    "plot": "figname.png",
+    "plot_defined_in": ".venv/lib/python3.12/site-packages/scipy/stats/_morestats.py",
+    "csv_matches": [],
+    "has_csv": false
+  },
+  {
+    "plot": "figname.png",
+    "plot_defined_in": ".venv/lib/python3.12/site-packages/scipy/stats/_morestats.py",
+    "csv_matches": [],
+    "has_csv": false
+  },
+  {
+    "plot": "figure.xyz",
+    "plot_defined_in": ".venv/lib/python3.12/site-packages/matplotlib/backends/backend_template.py",
+    "csv_matches": [],
+    "has_csv": false
+  },
+  {
+    "plot": "fname1.png",
+    "plot_defined_in": ".venv/lib/python3.12/site-packages/matplotlib/tests/test_figure.py",
+    "csv_matches": [],
+    "has_csv": false
+  },
+  {
+    "plot": "laplace_final.svg",
+    "plot_defined_in": ".venv/lib/python3.12/site-packages/numba/cuda/tests/doc_examples/test_laplace.py",
+    "csv_matches": [],
+    "has_csv": false
+  },
+  {
+    "plot": "laplace_initial.svg",
+    "plot_defined_in": ".venv/lib/python3.12/site-packages/numba/cuda/tests/doc_examples/test_laplace.py",
+    "csv_matches": [],
+    "has_csv": false
+  },
+  {
+    "plot": "struve_convergence.png",
+    "plot_defined_in": ".venv/lib/python3.12/site-packages/scipy/special/_precompute/struve_convergence.py",
+    "csv_matches": [],
+    "has_csv": false
+  },
+  {
+    "plot": "test",
+    "plot_defined_in": ".venv/lib/python3.12/site-packages/matplotlib/tests/test_figure.py",
+    "csv_matches": [
+      {
+        "csv": "test.csv",
+        "defined_in": ".venv/lib/python3.12/site-packages/pandas/errors/__init__.py"
+      },
+      {
+        "csv": "memory://test/test.csv",
+        "defined_in": ".venv/lib/python3.12/site-packages/pandas/tests/io/test_fsspec.py"
+      },
+      {
+        "csv": "testmem://test/test.csv",
+        "defined_in": ".venv/lib/python3.12/site-packages/pandas/tests/io/test_fsspec.py"
+      },
+      {
+        "csv": "testmem://test/test.csv",
+        "defined_in": ".venv/lib/python3.12/site-packages/pandas/tests/io/test_fsspec.py"
+      }
+    ],
+    "has_csv": true
+  },
+  {
+    "plot": "test.png",
+    "plot_defined_in": ".venv/lib/python3.12/site-packages/matplotlib/tests/test_figure.py",
+    "csv_matches": [
+      {
+        "csv": "test.csv",
+        "defined_in": ".venv/lib/python3.12/site-packages/pandas/errors/__init__.py"
+      },
+      {
+        "csv": "memory://test/test.csv",
+        "defined_in": ".venv/lib/python3.12/site-packages/pandas/tests/io/test_fsspec.py"
+      },
+      {
+        "csv": "testmem://test/test.csv",
+        "defined_in": ".venv/lib/python3.12/site-packages/pandas/tests/io/test_fsspec.py"
+      },
+      {
+        "csv": "testmem://test/test.csv",
+        "defined_in": ".venv/lib/python3.12/site-packages/pandas/tests/io/test_fsspec.py"
+      }
+    ],
+    "has_csv": true
+  }
+]
